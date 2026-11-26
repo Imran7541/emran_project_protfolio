@@ -10,6 +10,7 @@
 # Static assets caching (1 year immutable for hashed / 1 day for assets)
 /assets/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+  Access-Control-Allow-Origin: *
 
 # OpenGraph and Favicon assets caching
 /emran_suit.jpg
