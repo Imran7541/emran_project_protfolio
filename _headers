@@ -11,6 +11,14 @@
 /assets/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
+# OpenGraph and Favicon assets caching
+/emran_suit.jpg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+  Access-Control-Allow-Origin: *
+/favicon.svg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+  Access-Control-Allow-Origin: *
+
 # Edge API rules
 /api/*
   Access-Control-Allow-Origin: *

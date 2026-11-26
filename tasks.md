@@ -112,9 +112,9 @@
 - [x] T081 [US22] Author automated test suite `tests/test_atelier_vesper_integration.py` verifying data models, DOM card presence, category filtering, image assets, and live chatbot responses
 - [x] T082 [US22] Run full automated test suite (100% green), deploy live to Cloudflare Pages (`emrandev` & `emran-portfolio`), sync to Coolify Docker container (port 8088), and push to GitHub `origin main`
 
-## Phase 23: Rebranding Professional Designation to "AI-Driven Software Developer" (Spec 027)
-- [x] T083 [US23] Update `index.html`: `<title>`, `<meta name="description">`, `<meta property="og:title">`, `<meta name="twitter:title">`, Schema.org `"jobTitle"`, hero heading `<h2>AI-Driven Software Developer</h2>`, and portrait alt text
-- [x] T084 [US23] Update `contact.html`: `<title>`, `<meta property="og:title">`, `<meta name="twitter:title">`
+## Phase 23: Rebranding Professional Designation to "AI-Driven Full-Stack Developer" (Spec 027)
+- [x] T083 [US23] Update `index.html`: `<title>`, `<meta name="description">`, `<meta property="og:title">`, `<meta name="twitter:title">`, Schema.org `"jobTitle"`, hero heading `<h2>AI-Driven Full-Stack Developer</h2>`, portrait alt text, and full OpenGraph image metadata (`og:image:secure_url`, `og:image:type`, exact 1024x1024 dimensions)
+- [x] T084 [US23] Update `contact.html`: `<title>`, `<meta property="og:title">`, `<meta name="twitter:title">`, and OpenGraph image metadata
 - [x] T085 [US23] Synchronize AI knowledge base & chatbot personas in `data/ai-knowledge.json`, `js/ai-widget.js`, `server.js`, and `functions/api/chat.js`
 - [x] T086 [US23] Author automated verification test suite `tests/test_title_update.py` and run full regression suite (all 9 suites, 100% green)
-- [x] T087 [US23] Sync updates to Coolify Docker container (`66e50e9a45e9`, port 8088), deploy live to Cloudflare Pages (`emrandev` & `emran-portfolio`), refresh backup archive, and push to GitHub `origin main`
+- [x] T087 [US23] Sync updates to Coolify Docker container (`66e50e9a45e9`, port 8088), configure asset caching headers in `_headers`, deploy live to Cloudflare Pages (`emrandev` & `emran-portfolio`), refresh backup archive, and push to GitHub `origin main`
