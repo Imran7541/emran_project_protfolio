@@ -237,6 +237,17 @@
   - Synced to Coolify Docker container (`66e50e9a45e9`, port 8088) and deployed live to Cloudflare Pages (`https://emrandev.pages.dev` and `https://emran-portfolio.pages.dev`).
   - Captured desktop verification artifact (`live_atelier_vesper_desktop.png`).
 
+- [x] **Rebranding Professional Designation to "AI-Driven Software Developer" (Spec 027 - Phase 23 / User Request)**:
+  - Addressed WhatsApp link preview screenshot (`media_1795699208327_bc3d0d24.png`) where `emran-portfolio.pages.dev` displayed "Senior Full-Stack AI Engineer...".
+  - Updated designation to user's desired title: **"AI-Driven Software Developer"** executed strictly via **Project Agent (Workspace Local)**.
+  - Updated `index.html`: `<title>Emran Hosen — AI-Driven Software Developer</title>`, `<meta name="description">`, `<meta property="og:title">`, `<meta name="twitter:title">`, Schema.org `"jobTitle"`, hero heading `<h2>AI-Driven Software Developer</h2>`, and portrait alt text.
+  - Updated `contact.html`: `<title>`, `<meta property="og:title">`, and `<meta name="twitter:title">`.
+  - Updated AI knowledge base matrices & chatbot personas across `data/ai-knowledge.json`, `js/ai-widget.js`, `server.js`, and `functions/api/chat.js`.
+  - Authored automated verification test suite `tests/test_title_update.py` and confirmed 100% green pass across all 9 regression suites.
+  - Synced to Coolify Docker container (`66e50e9a45e9`, port 8088) and verified live HTTP 200.
+  - Deployed live to Cloudflare Pages (`https://emrandev.pages.dev` and `https://emran-portfolio.pages.dev`) and verified live OpenGraph tags via curl.
+  - Refreshed full repository backup `emran_portfolio_full_backup.zip`.
+
 ## Pending Items
 - [ ] Connect "My Resume" button to user's real CV/resume link or PDF when uploaded.
 

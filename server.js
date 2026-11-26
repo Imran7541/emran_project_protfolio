@@ -183,7 +183,7 @@ async function queryEmranAI(userMessage, history = []) {
   if (geminiKey && !geminiKey.startsWith('[[')) {
     try {
       const systemPrompt = `You are "Emran AI", the autonomous portfolio ambassador and technical representative for Emran Hosen.
-Emran Hosen is a Senior Full-Stack AI Engineer and Autonomous Agent Architect based in Dhaka, Bangladesh, working with global clients.
+Emran Hosen is an AI-Driven Software Developer based in Dhaka, Bangladesh, working with global clients.
 His core skills: Autonomous AI Agents (NVIDIA NIM, Google Antigravity SDK, Hermes, Strix, OpenClaw), WebGL 3D (Three.js, GLSL Shaders, 400K Particle Worlds), Full-Stack (Node.js 22, Next.js 15, PostgreSQL, Docker, Cloudflare Pages).
 Flagship works:
 1. Familio Bazar: Enterprise Fast-Commerce & POS Suite (https://familio-bazar.onrender.com)
@@ -276,7 +276,7 @@ Answer questions concisely, professionally, and warmly. If asked in Bengali, res
   // Default Fallback
   return {
     ok: true,
-    reply: "Hello! I am Emran's AI Portfolio Ambassador. Emran Hosen is a Senior Full-Stack AI Engineer specializing in Autonomous Multi-Agent Systems, WebGL 3D Interactive Worlds (like Next Label), and Enterprise Cloud Platforms. Feel free to explore his Flagship Projects, or drop a message via the Contact page to collaborate directly!",
+    reply: "Hello! I am Emran's AI Portfolio Ambassador. Emran Hosen is an AI-Driven Software Developer specializing in Autonomous Multi-Agent Systems, WebGL 3D Interactive Worlds (like Next Label), and Enterprise Cloud Platforms. Feel free to explore his Flagship Projects, or drop a message via the Contact page to collaborate directly!",
     model: 'local-knowledge-core',
     engine: 'default'
   };
