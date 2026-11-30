@@ -93,36 +93,6 @@
     }
   },
   {
-    "id": 6,
-    "slug": "fintech-autonomous-settlement",
-    "title": "Autonomous Multi-Agent FinTech Settlement Core",
-    "category": "Enterprise AI & Financial Infrastructure",
-    "projectType": "private",
-    "period": "Proprietary Architecture",
-    "badge": "Enterprise Private System",
-    "badgeColor": "accent",
-    "status": "Enterprise Production",
-    "statusColor": "emerald",
-    "previewImage": "assets/fintech_settlement_preview.png",
-    "description": "Distributed financial reconciliation engine coordinating autonomous payment verification agents across bKash, Nagad, and Stripe APIs. Real-time idempotent ledger, fraud anomaly detection, and automated audit logs.",
-    "tags": [
-      "Node.js Microservices",
-      "Redis Streams",
-      "PostgreSQL",
-      "AES-256",
-      "Zero-Trust API"
-    ],
-    "repoUrl": null,
-    "hasPublicRepo": false,
-    "confidentiality": "Proprietary Commercial Core • Client Confidential (NDA)",
-    "liveDemoUrl": null,
-    "liveTelemetry": {
-      "settlement": "< 120ms Latency",
-      "uptime": "99.99% Availability",
-      "compliance": "PCI-DSS Level 1 Ready"
-    }
-  },
-  {
     "id": 8,
     "slug": "ember-cafe-gulshan",
     "title": "EMBER CAFE: 22-Hour Rooftop Dining & Specialty Steaks",
