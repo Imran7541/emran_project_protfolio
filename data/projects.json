@@ -1,5 +1,65 @@
 [
   {
+    "id": 11,
+    "slug": "somriddhi-trade-erp",
+    "title": "Somriddhi: Enterprise Trade Operations Platform (Trade OS)",
+    "category": "Enterprise Trade Operating System & ERP",
+    "projectType": "public",
+    "period": "2026 Production",
+    "badge": "Production Platform",
+    "badgeColor": "teal",
+    "status": "Cloudflare Workers Live",
+    "statusColor": "emerald",
+    "previewImage": "assets/somriddhi_trade_erp_preview.png",
+    "description": "Enterprise Trade Operating System engineered for Bangladesh international trade operations. Features real-time LC & banking tracking, import/export shipment pipelines, customs C&F workflows, live USD/BDT FX telemetry, and multi-ledger financial analytics.",
+    "tags": [
+      "Next.js App Router",
+      "TypeScript",
+      "Tailwind CSS",
+      "Cloudflare Workers",
+      "Trade ERP"
+    ],
+    "repoUrl": null,
+    "hasPublicRepo": false,
+    "confidentiality": null,
+    "liveDemoUrl": "https://somriddhi-trade-erp.imranrband100.workers.dev/dashboard",
+    "liveTelemetry": {
+      "deployment": "Cloudflare Workers Edge",
+      "domain": "Bangladesh International Trade OS",
+      "status": "Live Production"
+    }
+  },
+  {
+    "id": 12,
+    "slug": "assdi-edumanage-lms",
+    "title": "ASSDI EduManage: Learning & Course Management System",
+    "category": "EdTech, Bilingual LMS & Smart Attendance",
+    "projectType": "public",
+    "period": "2026 Production",
+    "badge": "Production Platform",
+    "badgeColor": "emerald",
+    "status": "Live EdTech Platform",
+    "statusColor": "emerald",
+    "previewImage": "assets/assdi_lms_preview.png",
+    "description": "Full-stack bilingual (Bangla & English) Learning Management System for As-Sunnah Skill Development Institute. Features smart QR attendance tracking, daily lesson comprehension feedback, multi-role dashboards, and offline-ready PWA support.",
+    "tags": [
+      "Next.js App Router",
+      "TypeScript",
+      "Tailwind CSS",
+      "Smart QR Attendance",
+      "PWA Ready"
+    ],
+    "repoUrl": null,
+    "hasPublicRepo": false,
+    "confidentiality": null,
+    "liveDemoUrl": "https://documentary-witness-meaningful-adjustments.trycloudflare.com",
+    "liveTelemetry": {
+      "languages": "Bilingual (BN / EN)",
+      "attendance": "Smart QR Real-Time",
+      "pwa": "Offline-Ready PWA"
+    }
+  },
+  {
     "id": 1,
     "slug": "familio-bazar-ecommerce",
     "title": "Familio Bazar: Enterprise E-Commerce & POS Suite",
