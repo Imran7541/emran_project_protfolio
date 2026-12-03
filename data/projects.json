@@ -49,8 +49,8 @@
       "Smart QR Attendance",
       "PWA Ready"
     ],
-    "repoUrl": null,
-    "hasPublicRepo": false,
+    "repoUrl": "https://github.com/Imran7541/assdi-edumanage",
+    "hasPublicRepo": true,
     "confidentiality": null,
     "liveDemoUrl": "https://assdi-edumanage.pages.dev",
     "liveTelemetry": {
